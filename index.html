@@ -1,0 +1,1308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#100b24">
+<title>The Sakshi Universe ✦</title>
+<style>
+:root{--bg:#090719;--panel:rgba(27,20,55,.78);--pink:#ffb6dc;--lav:#cdb8ff;--gold:#ffe2a8;--white:#fff8ff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 20% 10%,#38205e 0,transparent 35%),radial-gradient(ellipse at 85% 30%,#321b50 0,transparent 30%),var(--bg);color:var(--white);font-family:Georgia,'Times New Roman',serif;line-height:1.7;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.5;background-image:radial-gradient(2px 2px at 20px 30px,#fff,transparent),radial-gradient(1px 1px at 80px 90px,#fff,transparent),radial-gradient(1px 1px at 140px 40px,#ffd9f2,transparent),radial-gradient(2px 2px at 220px 160px,#fff,transparent);background-size:260px 200px;z-index:-1}
+a{color:var(--pink)}button{font:inherit;cursor:pointer}.wrap{width:min(960px,92%);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 18px;position:relative}.eyebrow{letter-spacing:.22em;text-transform:uppercase;color:var(--lav);font:12px Arial,sans-serif}.hero h1{font-size:clamp(2.8rem,8vw,6rem);line-height:1.05;margin:18px 0;background:linear-gradient(90deg,#fff,var(--pink),var(--lav));color:transparent;background-clip:text}.hero p{max-width:650px;color:#e5d9f5;font-size:1.1rem}.btn{border:1px solid #bda1ef;background:linear-gradient(120deg,#573b80,#9a548d);color:white;border-radius:999px;padding:12px 22px;margin:8px;box-shadow:0 0 25px #a56cbb44}.section{padding:76px 0}.section h2{text-align:center;font-size:clamp(2rem,5vw,3rem);color:var(--pink);line-height:1.2}.sub{text-align:center;color:#cdbfdf;margin:-8px auto 32px}.card{background:var(--panel);border:1px solid #8065a455;border-radius:22px;padding:clamp(20px,4vw,34px);margin:20px 0;box-shadow:0 18px 55px #0005;backdrop-filter:blur(8px)}.card h3{color:var(--gold);margin-top:0}.message{white-space:pre-wrap;color:#f5eefa;font-size:1.02rem}.memory-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.memory-grid .card{margin:0}.stars{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}.star{background:linear-gradient(145deg,#251943,#17102e);border:1px solid #a58ad866;border-radius:18px;padding:22px 12px;color:#fff;text-align:center;min-height:135px}.star span{display:block;font-size:2rem;color:#ffe4a8}.star small{color:#cdb8ff}.star-content{display:none}.star-content.open{display:block}.playlist{display:grid;gap:14px}.track{display:flex;align-items:center;gap:16px;background:#211839;border:1px solid #9b7fc544;border-radius:16px;padding:14px}.cover{width:58px;height:58px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#b06eaa,#45346f);font-size:1.6rem}.track p{margin:0}.track small{color:#cbbbdc}.track a{margin-left:auto}.footer{text-align:center;padding:60px 15px;color:#cdb8ff}.music{position:fixed;right:16px;bottom:16px;z-index:5;background:#291b45;border:1px solid #d9b9ff88;color:white;border-radius:999px;padding:10px 16px;box-shadow:0 8px 30px #0008}.note{font:12px Arial,sans-serif;color:#bbaed0}.hidden{display:none}
+@media(max-width:600px){.section{padding:52px 0}.card{border-radius:17px}.track{align-items:flex-start;flex-wrap:wrap}.track a{margin-left:74px}}
+</style>
+</head>
+<body>
+<button class="music" id="musicBtn" aria-label="Play or pause background music">♫ Music: Off</button>
+<audio id="bgMusic" loop preload="none"></audio>
+<header class="hero">
+ <div><div class="eyebrow">A little universe made with memories</div>
+ <h1>The Sakshi<br>Universe ✦</h1>
+ <p>Hii Sakshi… kuch baatein abhi bhi baaki hain. This little universe holds memories, smiles, lessons and a few words from Shivi.</p>
+ <button class="btn" id="enterBtn">Enter our little universe ✨</button>
+ <p class="note">Music starts when you choose to play it. ♡</p></div>
+</header>
+<main class="wrap">
+<section class="section" id="memories"><h2>Our Memory Galaxy</h2><p class="sub">Some little things stay in your heart.</p>
+<div class="memory-grid">
+<article class="card"><h3>01 — Woh Aankhen, Woh Smile</h3><div class="message">Pata hai Sakshi, tumhari kuch chhoti-chhoti cheezein aaj bhi yaad hain.
+
+Woh aankhein band karke, cheeks upar karke ek cute si smile dena… pata nahi tumhe khud bhi yaad hai ya nahi, but mujhe woh moment bahut pyaara lagta tha.
+
+Aur jab tum traditional mein hoti thi na, woh tumhari chhoti si bindi… uff! Pata nahi kyun, lekin woh tum par hamesha se itni cute lagti thi.
+
+Shayad tumhare liye ye sab normal si baatein hongi, lekin mere liye ye wahi chhoti-chhoti details hain jo kisi ko special bana deti hain.
+
+Some little things stay in your heart, even when the moments have passed. ❤️</div></article>
+<article class="card"><h3>02 — Tumhari Chhoti-Chhoti Adatein</h3><div class="message">Aur tumhari kuch aadatein… hehe, woh kaise bhool sakta hoon?
+
+Tumhara baar-baar "bhai" bolna, tumhara woh hehehehe karna, aur pata nahi kahan se "lulu bhaap" bol dena. 😂
+
+Aur tumhara mujhe "Shivi" bulana… pata nahi kyun, lekin tumhare muh se apna naam sunna hi alag lagta tha.
+
+Tumhara woh OTD dena, jo mujhe bilkul achha nahi lagta tha, lekin tumhara usse dena bhi apne aap mein ek alag hi baat thi.
+
+Aur haan, tumhara mujhe hamesha adore karna… woh feeling bhi bahut special thi.
+
+Aur woh tumhari thumbs-up wali picture click karna! 😂 Pata nahi tumhe yaad bhi hai ya nahi, but mere dimaag mein woh chhoti si picture abhi bhi saved hai.
+
+Aur tumhari ye saari chhoti-chhoti baatein, Sakshi, meri favourite memories ka hissa hain. ❤️</div></article>
+<article class="card"><h3>03 — Our Pagalpanti & Inside Jokes</h3><div class="message">Aur hum dono ki conversations…
+
+Mera achanak se conversation ka table turn kar dena aur tumhe confuse kar dena. 😂
+
+Aur tumhari spelling mistakes! Tumhe spelling errors bilkul pasand nahi the, aur main jaan-bujhkar tumhari kisi spelling mistake ko pakad leta tha, bas tumhe chidhane ke liye. Mujhe pata tha tumhe kitna irritate hota hai, aur shayad isi liye mujhe aur maza aata tha. Hehehe!
+
+Phir kabhi-kabhi tumhara woh double chin dikh jaana… aur tumhari baar-baar wali "NO MAIDA POLICY!" 😂
+
+Lekin sach kahun toh, mujhe humari ye silly conversations bhi bahut yaad aati hain.
+
+Kuch jokes shayad duniya ko samajh na aayein, kyunki unka context sirf hum dono ke paas tha. ❤️</div></article>
+<article class="card"><h3>04 — You Were There, Through It All</h3><div class="message">Sakshi, ek cheez hai jo main kabhi nahi bhool sakta… tumhara mere saath hona.
+
+Jab main pehli baar screen out hua tha, ya jab main CDS mein fail ho gaya tha, tab tumhara mere saath rehna. Shayad us waqt main khud bhi nahi jaanta tha ki aage kya hoga, lekin tumhara saath hona mere liye bahut मायने rakhta tha.
+
+Aur phir woh starting days… jab tumhare saamne maine Best Cadet Award paaya, ya CM Award mila. Tumhara mere liye proud feel karna… pata hai, woh mere liye kitna special tha?
+
+Khud se zyada achha shayad tab lagta tha jab tum meri kisi achievement par khush hoti thi.
+
+Aur AFCAT ke result ka woh waiting period… jab result nahi aa raha tha aur main bas wait kar raha tha. Tumhara mere saath chai par baithna, meri baatein sunna aur us waqt mera saath dena… woh bhi mujhe yaad hai.
+
+Pata hai, shayad tumhe inmein se kuch moments yaad hon, kuch bhool bhi gayi hogi. Lekin main yaad rakhta hoon.
+
+Main tumhe ye sab isliye nahi bata raha ki tumhe kuch feel karwana chahta hoon, balki isliye kyunki main chahta hoon ki tumhe pata rahe ki tumne mere liye jo chhoti-badi cheezein ki, woh mere liye kabhi chhoti nahi thi.
+
+I remember everything, Sakshi. And I'm genuinely grateful that you were there. ❤️</div></article>
+<article class="card"><h3>05 — The Future We Used to Imagine</h3><div class="message">Aur phir woh humare future ki baatein…
+
+Yaad hai, tumhara mera ball partner banna? 😂 Pata nahi humne kitni baar aage ki chhoti-badi cheezon ke baare mein imagine kiya tha.
+
+Tumhara ye kehna ki meri mummy tumhe mujhse zyada pasand karengi… Pata nahi tumhe itna confidence kahan se aata tha, but mujhe tumhari ye baat bahut achhi lagti thi.
+
+Tumhare woh videos banana, kabhi mere papa ko koi message dene ke liye, kabhi apne baare mein kuch batane ke liye… aur tumhara apni chhoti-badi baatein mere saath share karna.
+
+Mujhe achha lagta tha jab tum mujhe apne baare mein batati thi. Tumhari daily life ki baatein, tumhare thoughts, tumhari random stories… mujhe sab sunna achha lagta tha.
+
+Shayad future ki sabse khoobsurat baat ye nahi thi ki humne kya-kya plan kiya tha, balki ye thi ki un plans mein hum ek-doosre ko imagine karte the.
+
+Pata nahi tumhe ye sab kitna yaad hai, lekin mere liye ye moments aaj bhi bahut special hain.
+
+Kabhi-kabhi future ki woh chhoti-chhoti imaginations bhi yaad reh jaati hain, jo kabhi reality ban hi nahi paayin. ❤️</div></article>
+</div></section>
+
+<section class="section"><h2>A Thank You, and a Sorry</h2><article class="card"><div class="message">Thank you, Sakshi. For everything. ❤️
+
+Thank you for being there with me, for supporting me, for celebrating my little achievements and for leaving behind so many beautiful memories.
+
+And I'm genuinely sorry.
+
+Sorry for making you feel unwanted, for making you feel like you weren't important, or that you were someone I could take for granted.
+
+Tum hamesha important thi, aur ho. Tumhe kabhi unwanted feel karana mera intention nahi tha, lekin ab samajh aata hai ki sirf intention achha hone se saamne wale ko hurt hone se nahi roka ja sakta.
+
+Meri apni insecurities thi, meri vulnerabilities thi, aur shayad un sabke beech main itna ulajhta chala gaya ki tumhari feelings ko utni achhi tarah samajh hi nahi paaya jitna mujhe samajhna chahiye tha.
+
+Main apni problems mein itna kho gaya ki anjaane mein tumhe bhi khota chala gaya.
+
+Haan, mujhe yaad hai ki maine breakup ki baat ki thi. Main ye nahi kahunga ki woh baatein hui hi nahi. Gusse mein bol deta tha, especially jab mujhe lagta tha ki meri circumstances ki wajah se tum khush nahi reh paa rahi ho, ya tumhari studies affect ho rahi hain.
+
+Lekin main ye bhi samajhta hoon ki gusse mein kahi hui baatein bhi hurt karti hain. Tumhe un baaton ko sunna pada, aur uske liye I'm sorry.
+
+Maine kabhi sach mein tumhe chhodne ka sapna bhi nahi dekha tha. Lekin aaj samajh aata hai ki mere mann mein kya tha, usse zyada important ye tha ki mere words aur actions tumhe kya feel kara rahe the.
+
+Shayad mujhe tumhe samajhna chahiye tha, tumhari feelings ko sunna chahiye tha, aur tumhe baar-baar ye feel karana chahiye tha ki tum important ho.
+
+Main ye sab tumse kisi jawab ki expectation mein nahi keh raha. Bas chahta hoon ki meri taraf se ye baat tum tak pahunch jaaye.
+
+Thank you for being a part of my life, Sakshi. And I'm sorry for the ways I failed to make you feel valued. ❤️</div></article></section>
+
+<section class="section"><h2>What Love Has Taught Me</h2><article class="card"><div class="message">Sakshi,
+
+Itne time ke baad, tumse contact mein na rehne ke baad, shayad ab mujhe samajh aane laga hai ki kisi se pyaar karna actually hota kya hai.
+
+Pyaar sirf woh thoughts nahi hote jo hum apne mann mein rakhte hain. Pyaar sirf kisi ke liye feelings hona nahi hota. Usse apne words aur actions se important feel karana bhi utna hi zaroori hota hai.
+
+Kisi ko ye pata hona chahiye ki woh special hai, ki uski baatein suni jaati hain, uski feelings matter karti hain aur zarurat padne par koi uske saath khada hai.
+
+Ab samajh aata hai ki saath dena kya hota hai, aur kisi ka saath dhoondhna kya hota hai.
+
+Mujhe pehle lagta tha ki pyaar sirf khushiyon ka hissa hota hai. Aur shayad main un logon mein se tha jinhone bachpan se ye seekha ki aadmi ko kisi ke saamne kamzor nahi dikhna chahiye.
+
+Hamesha yahi suna tha ki men don't cry in front of someone, apni feelings chhupao, khud handle karo.
+
+Lekin ab samajh aata hai ki duniya ke saamne strong rehna alag baat hai, aur jis insaan se tum pyaar karte ho uske saamne apni vulnerabilities share karna alag.
+
+Kabhi-kabhi apni problems batana, help maangna aur kisi ko apne difficult days ka hissa banana bhi zaroori hota hai.
+
+Shayad maine Papa se bahut kuch seekha, lekin unki tarah apni feelings chhupane ki aadat bhi le li. Woh galat nahi hain, unka apna tareeka hai. Lekin mujhe ab samajh aa raha hai ki mujhe apna tareeka badalna hoga.
+
+Ek aur cheez samajh aayi hai: kisi se milne jaana ya physically uske paas rehna hi saath dena nahi hota. Kabhi-kabhi door rehkar bhi emotionally present rehna, uski baatein sunna, uske difficult days mein support karna aur use ye feel karana ki woh akela nahi hai — ye sab bhi utna hi important hai.
+
+Aur haan, tum aur Isha di jo kehti rehti ho na ki agli baar kisi aur ke saath ye sab repeat mat karna, jo seekha hai use implement karna…
+
+Mujhe tumhari woh baat bhi yaad hai.
+
+Main jo kuch samjha hoon, jo kuch seekha hoon, use apne actions mein lana chahta hoon. Main nahi chahta ki meri feelings sirf words tak reh jaayein.
+
+Main tumse ek baat honestly kehna chahta hoon.
+
+Agar kabhi tumhe lage ki main kahin galat ho raha hoon, toh mujhe bata dena. Main sunne ki koshish karunga, samjhunga aur apne aap par kaam karunga. Lekin main ye bhi samajhta hoon ki change meri responsibility hai, tumhari nahi.
+
+Sakshi, main tumhe miss karta hoon. Tumse baat karna, tumhe dekhna, tumhare saath apni chhoti-badi baatein share karna — ye sab yaad aata hai.
+
+Aur haan, dil se ek wish hai…
+
+I would really like another chance with you.
+
+Ek chance jahan main sirf ye na kahun ki maine kya seekha hai, balki apne actions se dikha sakun ki main kitna samjha hoon.
+
+Lekin main tumhari feelings aur tumhare decision ki respect karunga. Tumhe koi jaldi nahi hai.
+
+Bas itna chahta hoon ki tum ye jaan sako ki maine apni galtiyon ko seriously samjha hai, aur main genuinely better insaan banne ki koshish kar raha hoon.
+
+This time, I want my actions to speak louder than everything I've ever said.
+
+— Shivi ❤️</div></article></section>
+
+<section class="section"><h2>A Little Something for Your Smile</h2><article class="card"><div class="message">pata from the starting itself before ur upgradation maine toh tumhe pheli baar dari sehmi jab app dare hue the for ur first day in lko on station and way u said sorry and tumhara apna chasma saahi karana tumahri uss din ki shivilary tum toh dari thi main toh upset tha and then i saw and my lefe went all in different from then to talking about u in the freshers to first meeting with u haklate u imagine national debate championn ek ladki ke samn hakla gaya and then tumhe parade dete time time tumhe tease karan tumhari dost ki sccoty kharab hoone per baana usske girne per tumhe guuse main bolna control yourself and tumhae bike sikhana i really lived those days and wish could live those days again tumhe padhte waqt dehne adore karne admire karna tumahre tarah padhne ki koshish karna tumko padhta dekh khud padhna lib aana tumhare sath padhna and then tumahre achanck se koi aisi cute si smile de dena jo mera poora din baan de and i wish u could see how much poteential u have in ur self and how much hardworking u are with the just correctly defing how brain with beauty looks like in the real world  an angel coming from heaven on earth and foused on studies with only ambition in her eyes working so hard for that with full dedication</div></article></section>
+
+<section class="section"><h2>For The Days When You Forget How Strong You Are</h2><article class="card"><div class="message">pata nhi kyun sakshi after me getting confrence out jo mujh laga tha main iss baar ho jaunga kyunki this time many circumstances were like i was going through many accessors were giving hiints and even the working staff there was giving hints toh 4th day yaahi soch raha tha when ill get through  i swear to god ill call u tell u share this with u first buut pata nhi kyunn tumahre baaremian sochte time kuch accha feel nhi ho rha tha phone toh tha nhi per tab bhi intutions abhut khrab the maine baat toh nhi kari kisi kyunki pata h koi batyga toh h nhi phir  jab calll kara or apne  kuch bola nhi  or darr lagne laaga phir kuch bhi dmmag main  nhi aaya aagaya apke pass lekin himmat nhi hui apka pss ghar ke pass aa sakun toh station per raat bhar wait kara socha ho skta h ajj aajooge nana nani ghar bhi nhi ja skta tha tumhe bhi pata h main nhi jaata tha uss baar bhi  jab document out hua tha toh diraclty chala gaya tha mera mann nhi karta h kisi ke pass jaane ka toh nhi gyaa station per tha wait kara mandir gaya tha subah  or sirf yahi managa bagwan se ki please apko khush rakhe kuch bhi hua h toh please usse himmat dena ki woh bear out kar ske apko hosla de ske or apko apki kabiliyat yaad dila ske or baata saake ki app kon ho woh sakshi ho jo kabhi darti nhi h jo hmseha khush rehti h mehnat karti h jo khu d per bhrosa rakhti h woh jo hmesh apne liye mehnat karti h woh jo ek smile hold karke saare chizen bear out karti h jo thdi naughty h or bahut smjhdaar h usse smjhana ki woh akeli nhi kabhi bhi main hoon hmesha usske sath woh chahe ya na chahe woh sath rakhe ya na  rakhe or bola ya a bole main hoonn uske sath khada hmesha woh glt  h ya saahi ye matter nhi karta mere liye mere liye hmesha app matter karte ho usske pass koi h jo usske liiye kuch bhi kar skta h usski khushi or smile ke liye khaada h usse dukhi dekh nhi skta h usske assun ko poochega usske ronne main abb uskka pass rahega usse hosla dega kandha dega to rely on and usske dukh main usska saathi banaega usse khushiyon main usse dekhega usske sath smile karega or dukh main usse smhbhalega main hooon sakshi no matter what is there in betweeen us but i am still there not just batane ya dikhane ke liye but rehne ke liye apke sath khaada honne ke liye sirf apke liye nahi apne liye bhi</div></article></section>
+
+<section class="section"><h2>Before This Year Ends…</h2><article class="card"><div class="message">before this year ends 
+ i would like to say sakshi that thank u for coming into my life starting this year with me giving me such beautiful memories to cherish and also to being into my life ik  meri glti ki waajah se hmne dono ne bahut kuch jhela h meri uss situation ki waajah se main nhi kar paya jo karna tha nhi support le paya ya de paya jo dena chahiye tha tumhe woh imporatnce jiski tum haqdar thi  or ho bhi but just because of my prior teachings and thoughts main nhi kar paya kya karun thoda imperfect type sa hoon na tumhari  tarah perfect nhi hoon tumhari tarah har chiz tiely samjh nhi aati h but abb sab chiz sikh chuka hoon main  i have learnt my lesson and everything nahi raha ja raha h tumhare bina nhi reh pa raha hoon tumhare se door tumharii awaj suune ke liye taras gaya hoon tamhe dehne ke liye taras gaya hoon pata h maine bataya tha na that  main ssb jaata tha toh sochata tha meri bhi gf ho jisse main chupp chup ke baat karun iss baar main gaya tha toh andar bhi tha but app nhi the apki memories this sirf yahi sochta tha that apke pass kya aisa karun ki wapis aa sakun apse baat kar sakun mujhe nhi pata kaise manate h jab insan itna gussa mere se sab bolte h bhool ja usse ladki hi toh but main unhe kaise bataun ki tum koi sirf gf nhi ho meri tum meri woh duniya jjiske sath mujhe aage bhi jeena h main koi  impulse main aakar main nhi soch smjh kar bol raha hoon main koi bura insan nhi hoon sakshi ya bekar insan it just jo chahiye sirf wahi chahiye wali habit h mere main uske alawa kuch nhi h or usse paane liye mehnat bhi karne ke liye ready hoon yeah koi jidd nahi h jidd main pada hoon yeah toh meri zindagi h jisse main apne sath dekhna chahta hoon and that jiske sath jeena chahta hoon and i am sorry tumhe itna late karne ke liye tumse sorry acche se na bol paane ke liye mujh epata h sab undo toh nhi ho skta h ki undo dabba do or sab theek ho jayega nhi hoga but ek baar or try karne se phele ki buri memories ko theek jarur kiya ja skta h aage anne wali chizen ko  theek nhi beautiful kiya jja skta h mere ko toh yeah bhi lagtah that jo tumne bola tha that lets get succesfful together main apke sath hi succefull hona pasand karunga  either with ur phyciall precense in my life or absence but will get u either way and wll surely achieve it but apko kaise wapis manun kaise bol skaun ki sakshi  now shivansh is changed not for somme else to get with but for u only to be with u only to make u smile to make u happy to make u satisfied with  everything i have done and doing is for u only  kisi or ke liye nhi mujhe sirf apko khush karna h sath rehna h chahe situation kuch bhi ho happy or sad sirf apke sath hi rehna h sath hi apko dekhna h hasna h toh apke sath rona h toh apke sath lets resatart our thing again with the lessons that i have leanrt not with the memories i gave u not with the bad things u have for me i am sorry for everything sakshi and i hope some day u realise that Shivansh truly loves u  koi jidd nhi h jo bbhi kiya sirf iss intenetion se ki tumhe wapis se bata sakun ki sakshi i can change the whole world of mine if something is about u if something is there becoming barrier will destroy it anyway 
+hope ki iss  nav varsh meri gayi hui khushiyan main wapis pa sakun mere se iss  saal ne bahut kuch cheena h mera bhai jaisa dost meri gf meri aim main bhi ek 23 saal ka ladka hoon yaar nhi ho pa raha h abb yaar akelebear out karna mere se bhi sab h but appka absence bahut khlta h mere ko yaar roooh tak kaamp jaati h meri bahut akela hoon tumhare bina sakshi bhagwan ne jo apne pass bula liya usse toh wapis nhi la skta main but apke liye khada toh ho hi skta hoon alteast apke liye ek baar or mauuka de kar dekh lo yaar ek baar or iss shivansh ko dimplu baby ko bhootni baby wala roop de do yaar  nhi rehna h tumhre bina kabhi bhi i love u sakshi not just today but to the rest of my life
+
+— Shivi</div></article></section>
+
+<section class="section" id="stars"><h2>Five Little Stars</h2><p class="sub">Five little reminders, whenever you need them.</p>
+<div class="stars">
+<button class="star" data-star="s1"><span>✦</span>When You Doubt Yourself<small>Open star 01</small></button>
+<button class="star" data-star="s2"><span>✧</span>When Life Gets Difficult<small>Open star 02</small></button>
+<button class="star" data-star="s3"><span>✦</span>When You Forget to Smile<small>Open star 03</small></button>
+<button class="star" data-star="s4"><span>✧</span>When You Feel Alone<small>Open star 04</small></button>
+<button class="star" data-star="s5"><span>✦</span>A Little Reminder From Shivi<small>Open star 05</small></button>
+</div>
+<div id="s1" class="card star-content"><h3>01 — When You Doubt Yourself</h3><div class="message">Sakshi, pata h ek baat bolni thi tumse... ❤️
+
+Pata h after being in a relationship mujhe realise hua ki kisi ek insaan ka kisi dusre ki life main kitna impact ho skta h. And tum meri life main woh insaan bani thi.Tumne mujhe itna motivate kiya h na shyd tumhe khud bhi realise nhi hoga. Tumhari wajah se mujhe khud ko better banane ka mann karta tha, tumhe padhte dekh kar khud padhne baith jaana, tumhari dedication dekh kar khud bhi apne goals ke liye seriously work karna. Pata nhi tumhe kabhi notice hua ya nhi but u were genuinely my biggest motivation.And sakshi i really wnat u to remember one thing always, never ever underestimate yourself. Pata h kabhi kahbi aisa hota h ki hum jitni mehnat karte h result uske according nhi milta, kabhi exam accha nhi jaata, kabhi kuch samajh nhi aata, kabhi lagta h ki yaar mujhse nhi ho payega. But please uss ek din ya ek result ki wajah se khud par doubt mat karna.Tum woh ladki ho jisse maine apne dreams ke liye itni mehnat karte dekha h. Tumhari woh dedication, woh ambition, woh khud ke liye kuch karne ka passion. I really admire all these things about u.And ek baat yaad h Ramayan main Hanuman ji ko bhi apni shaktiyon ka ehsaas nhi tha. Jab unhe samudra paar karke Lanka jaana tha toh Jambavan ji ne unhe unki powers yaad dilayi thi. Hanuman ji ke andar woh saari shaktiyan pehle se thi, bas unhe khud par bharosa karne ki zarurat thi.
+
+Sakshi, main bhi tumhe bas wahi yaad dilana chahta hoon.Tumhare andar bhi itni saari qualities hain jo shayad tum khud kabhi notice nhi karti. Tumhe bas unhe yaad rakhna h aur khud par bharosa rakhna h. Tumne jo bhi socha h apni life main achieve karne ke liye, tum woh sab kar sakti ho. Bas kabhi khud ko kisi ek failure ki wajah se kam mat samajhna.And please ye bhi yaad rakhna ki tumhe har waqt strong rehne ki zarurat nhi h. Kabhi thak jao toh rest kar lena, kabhi rona aaye toh ro lena, kabhi kuch samajh na aaye toh thoda ruk jaana. It's okay sakshi. Har din productive hona zaruri nhi hota, har din perfect hona bhi zaruri nhi hota.Bas apne dreams ko mat bhoolna aur sabse important khud ko mat bhoolna.Mujhe sach main tumhe apni life main bahut aage jaate hue dekhna h. Tum apne saare dreams achieve karo, tumhare parents tum par proud feel karein aur ek din tum khud apne aap ko dekh kar bolo ki yes, I did it.Aur jab kabhi lage na ki tumse nhi ho payega toh ek baar apni purani journey dekh lena. Dekhna kitna kuch kar chuki ho tum, kitni baar khud ko sambhala h, kitni mehnat ki h. Tumhe khud realise ho jayega ki tum kitni strong ho.Pata h tum meri motivation bani thi mujhe better banne ke liye, and i really hope ki tum hamesha khud ko bhi motivate karti raho aur apne dreams ke liye aise hi mehnat karti raho.
+
+And Sakshi, one last thing...
+
+Tumhe kisi ko prove karne ki zarurat nhi h ki tum kitni capable ho. Not even me. Bas khud par bharosa rakhna, apne aap ko kabhi kam mat samajhna aur apni woh naughty si smile kabhi mat khona.I believe in you sakshi, genuinely. And i hope someday tum bhi khud par utna hi believe karogi jitna main karta hoon.
+
+Keep going Dimplu Baby, abhi toh tumhe bahut kuch achieve karna h. ❤️
+
+— Shivi</div></div>
+<div id="s2" class="card star-content"><h3>02 — When Life Gets Difficult</h3><div class="message">pata h mere sath iss ek naya lessons sikhya ki appka kaam h  kaam karna result apke hath main hona joruri nhi h or woh maine sikha ki main constantly karta rahun jo kar raha hoon bass laga rahun  or bhoole per chodh duin sab wahi app bhi karo chodh do saari tension apni bhoole per hn difficult hota h but belive bhi hota h that kuch toh accha hoga kyunki mehnat toh kar rahe h hmm uske liye or kiya bhi h hmne sakshi never feel demotivated just rember u have everything in u and also me stading beside u to see u to clap so loud in ur achivement to console u in ur down and motivate u be with u and share that feeling with u stay with u whatever is going in between both of us and and make u feeel rest jab thaak jao tumhe sunanne ke liye jab tumhe kuch bolna h meri toh khrab h but belive bhi h ki kabhi na kbhi oth kuch na kuch toh theek h hoga waiise app bhi bass belive rakho sab theek ho agar hmre decided way main nhi ho raha toh jald hi uss bhoole ke soche hue tarike se toh hoga or wiase hbi app hi bolte ho ki app toh trishul dhrai ho toh apke sath toh bahut kuch hoga or woh bhi accha hoga or thodi deri hgi toh hmm dono sath milkar usse khicch layege share karenge woh sab chiz jo dono ke sath hoga or tab hmm dono ke sath ek dusre ke supporting system baneenge
+</div></div>
+<div id="s3" class="card star-content"><h3>03 — When You Forget to Smile</h3><div class="message">rember ur selfie from diwali jo apne bheji thi woh cute si smile and jab hmm trip per gaye the toh apne woh smile  di thi yaad h sab kitna mast sa tha wahi smile hold karke rakhna yaar  u realy carry that smile very beautifully bass jo hbi situation ho usse hold kiye rakhna chahe kuch bhi ho smile karna or bolna main sakshi hoon or main sab handle kar skti hoon or bhi in the best way possible or agar way nhi h toh baan dungi but hoga toh wahi jo apne socha h bass apna ek decision thoda sa impliment karlo make me also the part in ur life once again adn take decsion for both of us or main hoon na apni inquisitiveness se apke woh smile laane k eliye hn pata h abhi toh accha nhi lag raha hoonn main but hoga sab hoga jald hi hoga bass app apni lulu bhaap bolna uss sadness wali chiz ko or smile kar dena uss per mere ko bhi bol do yaar lululu bhaap apni ek recording bhej do meri bih life thodi khush ho jaaye i really miss ur audios alot yaar</div></div>
+<div id="s4" class="card star-content"><h3>04 — When You Feel Alone</h3><div class="message">pata h app kabhi bhi akele nhi ho kabhi feel bhi maat karna bass ek baar ankh baand karna or sochna mere barre main tum khud hi hassne lagogi main toh yahi karta hoon or smile apni retrive kar leta hoon main kabhi nahi manta hoon app door ho mere se back of the mind mere dimaag main apphi chalte rehte ho or mujhe accha bhi lagta h agar ho saake toh app bhi kar liya karo shyd accha lagne laage never feel that u are alone never misunderstood or would have to handle everything all alone main hoon hmesha or mere sath sath ur supporting didda ur mumma and papa bhai everyone just beside u to support u feel u make u feel understood and make u happy kajari ji sab h apke sath beelive rakho or karte raho jo kar rahe ho</div></div>
+<div id="s5" class="card star-content"><h3>05 — A Little Reminder From Shivi</h3><div class="message">bhootni baby jii never underetimate ur self never stop dreaming neverstop working hard life is full of up and down and like a roolerkoster with full of joy  happiness and sadness to sometime but kabhi khud ka sath maat chodhna yaaara tum ho special mere ko sbka toh nhi pata but mere liye toh bahut jyada special ho not because the way i see u but beacuse the person u are tumahri kindness dedication ambition naughtyness smile and also jo haar chiz ek revolutionariesed way main karne ka trika and hope that tum sab achieve karo apni mehnat se tumhare papa and mummy tum per proud ho ske tum apni har ek achievement ko celebrate kar sako or apne appko explooore kar skao apni khusiyan enjoy kar sako taaki tumm kabhi room achievenment celbrate karo toh main sabse tez taali baaza sakun tumahra osala baadha skun or kuch time apne liye bhinikal liya karo apne liye apne sath bhi dekh liya karo chale jaaya karo sankat mochan tum bolti hooo tumhe sukun miltah jaaya karo shaanti milegii tumhe wahan per believe in ur self</div></div>
+</section>
+
+<!-- ======================================
+     THE SAKSHI UNIVERSE - MUSIC EXPERIENCE
+====================================== -->
+
+<style>
+.music-corner {
+    width: min(92%, 850px);
+    margin: 65px auto;
+    padding: 30px 15px;
+    text-align: center;
+    color: white;
+}
+
+.music-heading {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 5vw, 42px);
+    color: #f4d8f7;
+}
+
+.music-subtitle {
+    color: #c6a9d1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 12px auto 30px;
+}
+
+/* Background music display - no extra play button */
+
+.bg-music-display {
+    max-width: 550px;
+    margin: 25px auto 38px;
+    padding: 17px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    border: 1px solid rgba(224,170,240,.3);
+    border-radius: 18px;
+    background: rgba(95,55,115,.22);
+    backdrop-filter: blur(12px);
+}
+
+.bg-music-icon {
+    width: 55px;
+    height: 55px;
+    flex-shrink: 0;
+    border-radius: 14px;
+    display: grid;
+    place-items: center;
+    font-size: 27px;
+    background: linear-gradient(135deg,#a36bb4,#39204d);
+    animation: musicPulse 2s infinite;
+}
+
+@keyframes musicPulse {
+    50% {
+        box-shadow: 0 0 20px rgba(225,160,245,.5);
+    }
+}
+
+.bg-music-info {
+    flex: 1;
+}
+
+.bg-music-info h3 {
+    margin: 0 0 7px;
+    color: #f7dff8;
+    font-family: Georgia, serif;
+}
+
+.bg-music-info p {
+    margin: 0;
+    color: #c5a9d0;
+    font-size: 12px;
+}
+
+/* Playlist cards */
+
+.song-grid {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 22px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.song-card {
+    padding: 11px;
+    text-align: left;
+    cursor: pointer;
+    border-radius: 18px;
+    border: 1px solid rgba(220,170,240,.2);
+    background: rgba(75,42,95,.2);
+    transition: .35s ease;
+}
+
+.song-card:hover {
+    transform: translateY(-6px);
+    border-color: #e6b5f2;
+    box-shadow: 0 0 25px rgba(210,130,235,.25);
+}
+
+.song-card.playing {
+    border-color: #f0c2ff;
+    box-shadow: 0 0 25px rgba(210,130,235,.3);
+}
+
+.song-cover {
+    width: 100%;
+    aspect-ratio: 1;
+    position: relative;
+    overflow: hidden;
+    border-radius: 13px;
+    background: linear-gradient(135deg,#60416d,#24132f);
+}
+
+.song-cover img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.song-card:hover img {
+    transform: scale(1.08);
+}
+
+.song-overlay {
+    position: absolute;
+    inset: 0;
+    display: grid;
+    place-items: center;
+    background: rgba(20,8,30,.35);
+    opacity: 0;
+    transition: .3s;
+}
+
+.song-card:hover .song-overlay,
+.song-card.playing .song-overlay {
+    opacity: 1;
+}
+
+.song-play-icon {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #f0d5f7;
+    color: #42234f;
+    font-size: 22px;
+}
+
+.song-title {
+    color: #f4d9f5;
+    font-family: Georgia,serif;
+    font-size: 16px;
+    margin: 13px 3px 5px;
+}
+
+.song-description {
+    color: #c5a9d0;
+    font-size: 12px;
+    margin: 0 3px 8px;
+}
+
+#musicStatus {
+    color: #e4c3ec;
+    font-size: 13px;
+    margin: 25px 0 10px;
+}
+
+.music-stop {
+    padding: 10px 23px;
+    border-radius: 25px;
+    border: 1px solid rgba(220,170,240,.4);
+    background: transparent;
+    color: #ead5f0;
+    cursor: pointer;
+}
+
+.music-stop:hover {
+    background: rgba(150,90,170,.3);
+}
+
+@media(max-width:480px) {
+    .song-grid {
+        gap: 12px;
+    }
+
+    .song-card {
+        padding: 8px;
+    }
+
+    .bg-music-display {
+        padding: 12px;
+    }
+}
+</style>
+
+
+<!-- BACKGROUND MUSIC -->
+
+<audio id="bgMusic"
+       src="music/background.mp3"
+       loop
+       preload="auto">
+</audio>
+
+
+<!-- PLAYLIST AUDIO -->
+
+<audio id="playlistAudio" preload="none"></audio>
+
+
+<!-- MUSIC CORNER -->
+
+<section class="music-corner" id="musicCorner">
+
+    <h2 class="music-heading">
+        A Little Music For You ♡
+    </h2>
+
+    <p class="music-subtitle">
+        Some songs carry memories that words cannot.
+        <br>
+        Here's a little playlist for you, Sakshi. ✨
+    </p>
+
+
+    <!-- Background music status -->
+
+    <div class="bg-music-display">
+
+        <div class="bg-music-icon">♫</div>
+
+        <div class="bg-music-info">
+            <h3>Our Background Music</h3>
+
+            <p id="backgroundStatus">
+                Waiting for you to enter our universe ♡
+            </p>
+        </div>
+
+    </div>
+
+
+    <!-- SONG COLLECTION -->
+
+    <div class="song-grid">
+
+        <div class="song-card"
+             data-song="music/song1.mp3">
+
+            <div class="song-cover">
+
+                <img src="images/song1.jpg"
+                     alt="First song picture">
+
+                <div class="song-overlay">
+                    <div class="song-play-icon">▶</div>
+                </div>
+
+            </div>
+
+            <h3 class="song-title">A Song For You</h3>
+            <p class="song-description"> when u feel like you are having bad day </p>
+
+        </div>
+
+
+        <div class="song-card"
+             data-song="music/song2.mp3">
+
+            <div class="song-cover">
+
+                <img src="images/song2.jpg"
+                     alt="Second song picture">
+
+                <div class="song-overlay">
+                    <div class="song-play-icon">▶</div>
+                </div>
+
+            </div>
+
+            <h3 class="song-title">tumhe ek phele nepali song acccha laga tha </h3>
+            <p class="song-description">Shayad abb yeah bhi aacha laage tumhe or kuch accha feel ho </p>
+
+        </div>
+
+
+        <div class="song-card"
+             data-song="music/song3.mp3">
+
+            <div class="song-cover">
+
+                <img src="images/song3.jpg"
+                     alt="Third song picture">
+
+                <div class="song-overlay">
+                    <div class="song-play-icon">▶</div>
+                </div>
+
+            </div>
+
+            <h3 class="song-title">For Your Smile</h3>
+            <p class="song-description">Keep that smile alive and cherish the memories ❤️</p>
+
+        </div>
+
+
+        <div class="song-card"
+             data-song="music/song4.mp3">
+
+            <div class="song-cover">
+
+                <img src="images/song4.jpg"
+                     alt="Fourth song picture">
+
+                <div class="song-overlay">
+                    <div class="song-play-icon">▶</div>
+                </div>
+
+            </div>
+
+            <h3 class="song-title">One More Memory</h3>
+            <p class="song-description">Just for you, or woh bhi ki jab yahi song per hmne pheli baar dance kiya tha apke.... ♡</p>
+
+        </div>
+
+    </div>
+
+
+    <p id="musicStatus">
+        Click any picture to play its song. 🎵
+    </p>
+
+    <button class="music-stop" id="stopSong">
+        ✕ Stop Song
+    </button>
+
+</section>
+
+
+<!-- MUSIC CONTROLS -->
+
+<script>
+
+(function() {
+
+    const bgMusic = document.getElementById("bgMusic");
+    const playlistAudio = document.getElementById("playlistAudio");
+
+    const bgStatus = document.getElementById("backgroundStatus");
+    const musicStatus = document.getElementById("musicStatus");
+
+    const songCards = document.querySelectorAll(".song-card");
+    const stopButton = document.getElementById("stopSong");
+
+    let backgroundWanted = false;
+    let currentPlaylistSong = false;
+
+
+    // START BACKGROUND MUSIC AFTER ENTERING THE WEBSITE
+
+    window.startUniverseMusic = async function() {
+
+        backgroundWanted = true;
+
+        if (currentPlaylistSong) return;
+
+        try {
+
+            await bgMusic.play();
+
+            bgStatus.textContent = "♫ Playing softly in the background";
+
+        } catch(error) {
+
+            bgStatus.textContent =
+                "Music needs a tap to start. ♡";
+
+            console.log("Background music:", error);
+
+        }
+
+    };
+
+
+    // PLAY SONG WHEN ITS PICTURE IS CLICKED
+
+    songCards.forEach(function(card) {
+
+        card.addEventListener("click", async function() {
+
+            const songPath = card.dataset.song;
+
+            // Pause background music immediately
+            bgMusic.pause();
+
+            bgStatus.textContent = "Paused while your song plays ♡";
+
+            // Stop previous playlist song
+            playlistAudio.pause();
+            playlistAudio.currentTime = 0;
+
+            // Set new song
+            playlistAudio.src = songPath;
+
+            songCards.forEach(function(item) {
+
+                item.classList.remove("playing");
+
+                item.querySelector(".song-play-icon").textContent = "▶";
+
+            });
+
+            card.classList.add("playing");
+
+            const title = card.querySelector(".song-title").textContent;
+
+            musicStatus.textContent = "Now playing: " + title + " ♡";
+
+            currentPlaylistSong = true;
+
+            try {
+
+                await playlistAudio.play();
+
+                card.querySelector(".song-play-icon").textContent = "♫";
+
+            } catch(error) {
+
+                currentPlaylistSong = false;
+
+                card.classList.remove("playing");
+
+                musicStatus.textContent =
+                    "Song couldn't play. Please check its file path.";
+
+                console.error("Playlist audio error:", error);
+
+            }
+
+        });
+
+    });
+
+
+    // RESUME BACKGROUND MUSIC WHEN PLAYLIST SONG ENDS
+
+    playlistAudio.addEventListener("ended", function() {
+
+        currentPlaylistSong = false;
+
+        songCards.forEach(function(card) {
+
+            card.classList.remove("playing");
+
+            card.querySelector(".song-play-icon").textContent = "▶";
+
+        });
+
+        musicStatus.textContent = "Hope you enjoyed that little song ♡";
+
+        if (backgroundWanted) {
+
+            bgMusic.play().then(function() {
+
+                bgStatus.textContent = "♫ Playing softly in the background";
+
+            }).catch(function(error) {
+
+                bgStatus.textContent = "Tap Enter to restart the music.";
+
+                console.log(error);
+
+            });
+
+        } else {
+
+            bgStatus.textContent = "Background music is off.";
+
+        }
+
+    });
+
+
+    // STOP PLAYLIST AND RETURN TO BACKGROUND MUSIC
+
+    stopButton.addEventListener("click", function() {
+
+        playlistAudio.pause();
+        playlistAudio.currentTime = 0;
+
+        currentPlaylistSong = false;
+
+        songCards.forEach(function(card) {
+
+            card.classList.remove("playing");
+
+            card.querySelector(".song-play-icon").textContent = "▶";
+
+        });
+
+        musicStatus.textContent = "Song stopped ♡";
+
+        if (backgroundWanted) {
+
+            bgMusic.play().then(function() {
+
+                bgStatus.textContent = "♫ Playing softly in the background";
+
+            }).catch(function(error) {
+
+                console.log(error);
+
+            });
+
+        }
+
+    });
+
+
+    // DISPLAY AUDIO ERRORS
+
+    bgMusic.addEventListener("error", function() {
+
+        bgStatus.textContent =
+            "Background file not found. Check music/background.mp3";
+
+    });
+
+    playlistAudio.addEventListener("error", function() {
+
+        musicStatus.textContent =
+            "Audio file not found. Check the selected song's filename.";
+
+    });
+
+})();
+
+</script>
+
+</main>
+
+<style>
+.wrap{width:min(820px,100% - 32px)}
+.hero{padding:64px 20px}
+.hero h1{-webkit-background-clip:text;margin:16px 0 24px}
+.hero p{margin:0 auto 24px}
+.section{padding:48px 0;scroll-margin-top:16px}
+.section h2{margin:0 0 20px}
+.sub{margin:0 auto 32px}
+.card{margin:0;padding:clamp(22px,5vw,44px)}
+.card h3{margin:0 0 16px;line-height:1.35}
+.message{max-width:68ch;margin:auto;line-height:1.85;overflow-wrap:anywhere}
+.memory-grid{grid-template-columns:1fr;gap:24px}
+.stars{display:flex;flex-wrap:wrap;justify-content:center;gap:14px}
+.star{flex:0 1 240px;padding:22px 16px;line-height:1.5}
+.star small{display:block;margin-top:8px}
+.star[aria-expanded="true"]{border-color:var(--gold)}
+.star-content.open{margin-top:24px}
+.music-corner{width:100%;margin:0 auto;padding:48px 0}
+.music-heading{margin:0 0 12px;line-height:1.25}
+.footer{padding:48px 20px 100px}
+.music{bottom:calc(16px + env(safe-area-inset-bottom,0px))}
+@media(max-width:600px){.wrap{width:calc(100% - 24px)}.section,.music-corner{padding:36px 0}.star{flex-basis:calc(50% - 7px)}}
+</style>
+<script>
+(function(){
+const $=id=>document.getElementById(id);
+// a fresh copy of an element drops the old script's listeners
+const fresh=el=>{const c=el.cloneNode(true);el.replaceWith(c);return c;};
+
+// remove the empty duplicate audio tag that was blocking the music
+document.querySelectorAll("audio#bgMusic:not([src])").forEach(a=>a.remove());
+const bg=$("bgMusic"), song=fresh($("playlistAudio")), stopBtn=fresh($("stopSong"));
+const cards=[...document.querySelectorAll(".song-card")].map(fresh);
+const btn=$("musicBtn"), bgStatus=$("backgroundStatus"), status=$("musicStatus");
+let wanted=true, current=null;
+bg.loop=true; bg.volume=0.5;
+
+function startBg(){
+  if(!wanted||current) return;
+  bg.play().catch(e=>{ if(!current&&e.name==="NotAllowedError") bgStatus.textContent="Tap anywhere to start the music ♡"; });
+}
+bg.addEventListener("play",()=>{btn.textContent="♫ Music: On";bgStatus.textContent="♫ Playing softly in the background";});
+bg.addEventListener("pause",()=>{btn.textContent="♫ Music: Off";bgStatus.textContent=current?"Paused while your song plays ♡":"Background music is off.";});
+bg.addEventListener("error",()=>{bgStatus.textContent="Background file not found. Check music/background.mp3";});
+
+// try autoplay; if the browser blocks it, start on the first tap or key press
+startBg();
+function unlock(e){
+  if(e.target.closest&&e.target.closest("#musicBtn,#stopSong")) return;
+  if(bg.paused) startBg();
+  document.removeEventListener("click",unlock);
+  document.removeEventListener("keydown",unlock);
+}
+document.addEventListener("click",unlock);
+document.addEventListener("keydown",unlock);
+
+function stopSong(message){
+  current=null; song.pause();
+  cards.forEach(c=>{c.classList.remove("playing");c.querySelector(".song-play-icon").textContent="▶";});
+  status.textContent=message;
+  startBg();
+}
+cards.forEach(card=>{
+  card.tabIndex=0; card.setAttribute("role","button");
+  card.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();card.click();}});
+  card.addEventListener("click",()=>{
+    const same=current===card;
+    stopSong("Song stopped ♡");
+    if(same) return;
+    current=card; bg.pause();
+    bgStatus.textContent="Paused while your song plays ♡";
+    song.src=card.dataset.song;
+    card.classList.add("playing");
+    card.querySelector(".song-play-icon").textContent="♫";
+    status.textContent="Now playing: "+card.querySelector(".song-title").textContent+" ♡";
+    song.play().catch(e=>{ if(current===card&&e.name!=="AbortError") stopSong("Song couldn't play. Please check its file path."); });
+  });
+});
+song.addEventListener("ended",()=>stopSong("Hope you enjoyed that little song ♡"));
+song.addEventListener("error",()=>{if(current) stopSong("Audio file not found. Check the song's filename.");});
+stopBtn.addEventListener("click",()=>stopSong("Song stopped ♡"));
+
+btn.addEventListener("click",()=>{
+  if(current){wanted=true;stopSong("Song stopped ♡");return;}
+  wanted=bg.paused;
+  wanted?startBg():bg.pause();
+});
+$("enterBtn").addEventListener("click",()=>{wanted=true;startBg();$("memories").scrollIntoView({behavior:"smooth"});});
+
+const stars=document.querySelectorAll(".star");
+stars.forEach(star=>{
+  star.setAttribute("aria-expanded","false");
+  star.addEventListener("click",()=>{
+    const box=$(star.dataset.star), open=!box.classList.contains("open");
+    document.querySelectorAll(".star-content").forEach(b=>b.classList.remove("open"));
+    stars.forEach(b=>b.setAttribute("aria-expanded","false"));
+    if(open){box.classList.add("open");star.setAttribute("aria-expanded","true");box.scrollIntoView({behavior:"smooth",block:"nearest"});}
+  });
+});
+})();
+</script>
+
+<!-- ======================================
+     THE SAKSHI UNIVERSE - VIDEO MEMORIES
+====================================== -->
+
+<style>
+.video-universe {
+    width: min(92%, 850px);
+    margin: 65px auto;
+    padding: 30px 15px;
+    text-align: center;
+    color: white;
+}
+
+.video-heading {
+    font-family: Georgia, serif;
+    font-size: clamp(27px, 5vw, 40px);
+    color: #f4d8f7;
+    margin-bottom: 12px;
+}
+
+.video-subheading {
+    color: #c6a9d1;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0 auto 30px;
+}
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 680px;
+    margin: auto;
+}
+
+.video-card {
+    padding: 10px;
+    border-radius: 18px;
+    border: 1px solid rgba(220,170,240,.25);
+    background: rgba(75,42,95,.22);
+    text-align: left;
+    transition: .35s ease;
+}
+
+.video-card:hover {
+    transform: translateY(-5px);
+    border-color: #e6b5f2;
+    box-shadow: 0 0 25px rgba(210,130,235,.2);
+}
+
+.video-preview {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    background: linear-gradient(135deg,#60416d,#24132f);
+}
+
+.video-preview video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.video-card h3 {
+    color: #f4d9f5;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    margin: 13px 3px 5px;
+}
+
+.video-card p {
+    color: #c5a9d0;
+    font-size: 12px;
+    margin: 0 3px 8px;
+}
+
+.video-caption {
+    color: #d9bce5;
+    font-size: 13px;
+    margin-top: 25px;
+}
+
+@media (max-width: 480px) {
+    .video-grid {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .video-universe {
+        padding: 25px 10px;
+    }
+}
+</style>
+
+
+<!-- VIDEO SECTION -->
+
+<section class="video-universe" id="videoMemories">
+
+    <h2 class="video-heading">
+        A Few Moments to Watch ♡
+    </h2>
+
+    <p class="video-subheading">
+        Sometimes a video says what words cannot.
+        <br>
+        Here's a little something I wanted you to see, Sakshi. ✨
+    </p>
+
+
+    <div class="video-grid">
+
+        <!-- VIDEO 1 -->
+
+        <div class="video-card">
+
+            <div class="video-preview">
+
+                <video
+                    class="sakshi-video"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="images/video1.jpg">
+
+                    <source src="videos/video1.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+            <h3>A Little Something ♡</h3>
+
+            <p>to remeber how we used to make videos and how u used blabber in those videos making it more memorable memories and how u used be proud on me during those days and love me like nobody else
+            .</p>
+
+        </div>
+
+
+        <!-- VIDEO 2 -->
+
+        <div class="video-card">
+
+            <div class="video-preview">
+
+                <video
+                    class="sakshi-video"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="images/video2.jpg">
+
+                    <source src="videos/video2.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+            <h3>Another Little Memory ✨</h3>
+
+            <p>One more thing to watch ki kaise apo tease out karne main mere ko mamza aata tha and apko bhi accha lagta tha .</p>
+
+        </div>
+
+
+        <!-- VIDEO 3 -->
+
+        <div class="video-card">
+
+            <div class="video-preview">
+
+                <video
+                    class="sakshi-video"
+                    controls
+                    playsinline
+                    preload="metadata"
+                    poster="images/video3.jpg">
+
+                    <source src="videos/video3.mp4"
+                            type="video/mp4">
+
+                    Your browser does not support video playback.
+
+                </video>
+
+            </div>
+
+            <h3>Just For You ❤️</h3>
+
+            <p>yaad hoga kaise hmm pheli baar mile the and kaise apko meri uss din ki hui haar chiz acchi lagi thi and kaise app phir time main glt bol ke phir mere ko bulaya tha ki app saahi main glt hooonn .</p>
+
+        </div>
+
+    </div>
+
+
+    <p class="video-caption">
+        Take your time. There's no hurry. ♡
+    </p>
+
+</section>
+
+
+<!-- VIDEO AND MUSIC COORDINATION -->
+
+<script>
+
+(function() {
+
+    const videos = document.querySelectorAll(".sakshi-video");
+
+    const bgMusic = document.getElementById("bgMusic");
+    const playlistAudio = document.getElementById("playlistAudio");
+
+    let backgroundWasPlaying = false;
+
+    videos.forEach(function(video) {
+
+        video.addEventListener("play", function() {
+
+            // Remember whether background music was playing
+            if (bgMusic && !bgMusic.paused) {
+                backgroundWasPlaying = true;
+            }
+
+            // Pause all music while video plays
+            if (bgMusic) {
+                bgMusic.pause();
+            }
+
+            if (playlistAudio) {
+                playlistAudio.pause();
+            }
+
+            // Pause any other video
+            videos.forEach(function(otherVideo) {
+                if (otherVideo !== video) {
+                    otherVideo.pause();
+                }
+            });
+
+        });
+
+
+        // Resume background music after video finishes
+        video.addEventListener("ended", function() {
+
+            if (backgroundWasPlaying && bgMusic) {
+
+                bgMusic.play().catch(function(error) {
+                    console.log("Music could not resume:", error);
+                });
+
+            }
+
+            backgroundWasPlaying = false;
+
+        });
+
+    });
+
+})();
+
+</script>
+
+<style>
+#backgroundSlideshow {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -2;
+    overflow: hidden;
+    pointer-events: none;
+    background: #090513;
+}
+
+#backgroundSlideshow .bg-slide {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 1.5s ease-in-out;
+    filter: brightness(0.42);
+}
+
+#backgroundSlideshow .bg-slide.active {
+    opacity: 1;
+}
+
+#backgroundSlideshow::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        to bottom,
+        rgba(9,5,20,.45),
+        rgba(15,7,28,.55),
+        rgba(9,5,20,.75)
+    );
+    pointer-events: none;
+}
+
+body {
+    background: transparent !important;
+}
+</style>
+
+<div id="backgroundSlideshow">
+
+    <img class="bg-slide active"
+         src="background-images/bg1.jpg"
+         alt="">
+
+    <img class="bg-slide"
+         src="background-images/bg2.jpg"
+         alt="">
+
+    <img class="bg-slide"
+         src="background-images/bg3.jpg"
+         alt="">
+
+    <img class="bg-slide"
+         src="background-images/bg4.jpg"
+         alt="">
+
+    <img class="bg-slide"
+         src="background-images/bg5.jpg"
+         alt="">
+
+    <img class="bg-slide"
+         src="background-images/bg6.jpg"
+         alt="">
+
+</div>
+
+<script>
+(function() {
+
+    const slides = document.querySelectorAll(
+        "#backgroundSlideshow .bg-slide"
+    );
+
+    let currentSlide = 0;
+
+    // Change picture every 3 seconds
+
+    setInterval(function() {
+
+        slides[currentSlide].classList.remove("active");
+
+        currentSlide = (currentSlide + 1) % slides.length;
+
+        slides[currentSlide].classList.add("active");
+
+    }, 8000);
+
+})();
+</script>
+<style>
+.ny-wrap{text-align:center;padding:36px 16px}
+.ny-btn{position:relative;overflow:hidden;border:1px solid #ffe2a8aa;border-radius:999px;
+  padding:16px 30px;color:#fff;font:600 1.05rem Georgia,serif;cursor:pointer;
+  background:linear-gradient(120deg,#6b3fa0,#c45c9c,#6b3fa0);background-size:200%;
+  animation:nyGlow 2.4s ease-in-out infinite;transition:transform .2s,background-position .6s}
+.ny-btn::after{content:"";position:absolute;top:0;left:-60%;width:35%;height:100%;
+  background:linear-gradient(90deg,transparent,#fff6,transparent);transform:skewX(-20deg);
+  animation:nyShine 3s infinite}
+.ny-btn:hover{transform:translateY(-3px) scale(1.04);background-position:100%}
+.ny-btn:active{transform:scale(.96)}
+.ny-btn:focus-visible{outline:3px solid #ffe2a8;outline-offset:4px}
+#nyWish{display:none;position:fixed;inset:0;z-index:999;align-items:center;justify-content:center;
+  padding:18px;background:#05030cd9;backdrop-filter:blur(6px);overflow:hidden}
+#nyWish.open{display:flex}
+.ny-card{position:relative;z-index:1;width:100%;max-width:430px;max-height:85vh;overflow:auto;
+  text-align:center;padding:34px 24px;color:#fff8ff;border:1px solid #ffe2a899;border-radius:26px;
+  background:radial-gradient(circle at top,#4b2a74,#160e2b 75%);
+  box-shadow:0 0 50px #d477d066;animation:nyIn .6s cubic-bezier(.2,1.4,.4,1)}
+.ny-card h2{margin:10px 0 18px;line-height:1.3;color:#ffe2a8;text-shadow:0 0 18px #ffb6dc88}
+.ny-spark{position:absolute;top:-30px;animation:nyFall linear infinite;pointer-events:none}
+@keyframes nyGlow{50%{box-shadow:0 0 32px #ff9bd5aa}}
+@keyframes nyShine{60%,100%{left:130%}}
+@keyframes nyIn{from{opacity:0;transform:scale(.7) translateY(30px)}}
+@keyframes nyFall{to{transform:translateY(110vh) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ny-btn,.ny-btn::after,.ny-card{animation:none}.ny-spark{display:none}}
+</style>
+
+<div class="ny-wrap">
+  <button type="button" class="ny-btn" onclick="showNY()">🎁 A New Year Wish For You</button>
+</div>
+
+<div id="nyWish" onclick="if(event.target===this)hideNY()">
+  <div class="ny-card">
+    <div style="font-size:2.2rem">🎆 ✨ 🎇</div>
+    <h2>Happy New Year 2027,<br>Sakshi ❤️</h2>
+    <p>Naya saal tumhare liye dher saari khushiyan, sukoon aur kamyabi laaye. Tumhare sapne poore hon aur tumhari pyaari si smile hamesha bani rahe. 🌸</p>
+    <p>Koi jawab dena zaroori nahi. Bas tum khush raho. ✨</p>
+    <p>— Shivi</p>
+    <button type="button" class="ny-btn" onclick="hideNY()">Close ♡</button>
+  </div>
+</div>
+
+<script>
+var nySeen=false;
+(function(){
+  var box=document.getElementById("nyWish");
+  document.body.appendChild(box);
+  for(var i=0;i<22;i++){
+    var s=document.createElement("span");
+    s.className="ny-spark";
+    s.textContent=["✨","🌸","💜","⭐"][i%4];
+    s.style.left=Math.random()*100+"%";
+    s.style.animationDuration=4+Math.random()*5+"s";
+    s.style.animationDelay=Math.random()*4+"s";
+    box.appendChild(s);
+  }
+})();
+function showNY(){nySeen=true;document.getElementById("nyWish").classList.add("open");}
+function hideNY(){document.getElementById("nyWish").classList.remove("open");}
+document.addEventListener("keydown",function(e){if(e.key==="Escape")hideNY();});
+setTimeout(function(){if(!nySeen)showNY();},30000);
+</script>
+<style>
+#backgroundSlideshow .bg-slide{object-fit:contain;filter:brightness(.65);transition:opacity 2.5s ease}
+
+.video-universe .video-grid{grid-template-columns:1fr;max-width:560px}
+.video-universe .video-preview{aspect-ratio:auto;background:#0b0714}
+.video-universe .video-preview video{height:auto;max-height:75vh;object-fit:contain}
+
+@media (max-width:600px){
+  .wrap{width:calc(100% - 20px)}
+  .card{padding:20px 16px}
+  .section,.music-corner{padding:28px 0}
+  .video-universe{width:calc(100% - 20px);margin:24px auto;padding:16px 0}
+  .star{flex:0 1 calc(50% - 7px);padding:14px 8px}
+  .music{right:10px;font-size:13px}
+}
+</style>
+
+<footer class="footer">The universe may end here… but the wish to see you happy will always remain. ❤️<br><small>— Shivi</small></footer>
+<!-- Sakshi Universe fix: paste this whole block just above </body> -->
+
+
+</body>
+</html>
